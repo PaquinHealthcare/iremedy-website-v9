@@ -95,6 +95,14 @@ footer .links a { color: var(--ink-2); }
   .card { padding: 1.25rem 1rem; }
   .btn { width: 100%; text-align: center; }
 }
+/* Small phones (e.g. 360px Android): keep the button label on one line and the 304px reCAPTCHA widget inside the card */
+@media (max-width: 400px) {
+  .btn { letter-spacing: 0.06em; padding-left: 1rem; padding-right: 1rem; }
+  .g-recaptcha { transform: scale(0.9); transform-origin: 0 0; margin-bottom: -8px; }
+}
+@media (max-width: 340px) {
+  .g-recaptcha { transform: scale(0.8); margin-bottom: -16px; }
+}
 </style>
 </head>
 <body>
@@ -190,7 +198,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="actions">
         <div class="g-recaptcha" data-sitekey="6LcpuOMqAAAAAIpF9gmfS2U6IraI0o4vdl9c8jVX"></div>
         <p id="form-error" class="error" role="alert"></p>
-        <button type="submit" class="btn" id="submit-btn">Continue to walkthroughs →</button>
+        <button type="submit" class="btn" id="submit-btn">Continue to walkthroughs&nbsp;→</button>
         <p class="privacy">We use the information you submit to follow up on your request, as described in our <a href="/privacy-policy">Privacy Policy</a>.</p>
       </div>
     </form>
@@ -326,7 +334,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     errBox.textContent = msg;
     errBox.classList.add('on');
     btn.disabled = false;
-    btn.textContent = 'Continue to walkthroughs →';
+    btn.textContent = 'Continue to walkthroughs\u00a0→';
   }
 
   form.addEventListener('submit', function (ev) {
