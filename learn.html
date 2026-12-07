@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Consent Mode v2 defaults (C-09) - analytics/ads storage denied until the visitor accepts -->
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({"gtm.start":
+new Date().getTime(),event:"gtm.js"});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
+"https://www.googletagmanager.com/gtm.js?id="+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,"script","dataLayer","GTM-WV8WXQ");</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product Walkthroughs | iRemedy Healthcare</title>
+<!-- First version for QR validation before A4M printing: keep out of search results until copy is approved. Remove this line at launch. -->
+<meta name="robots" content="noindex">
+<meta name="description" content="Request access to iRemedy product walkthroughs: MetaCommerce, MetaPharma, and TheTradeSpy.ai.">
+<link rel="canonical" href="https://iremedy.com/learn">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<style>
+:root {
+  --bg: #f2ede4; --bg-2: #ede8df; --bg-3: #e6e0d5;
+  --ink: #212E3E; --ink-2: #3D4D5E; --ink-3: #6b7280;
+  --teal: #0064A5; --teal-dk: #004E85;
+  --cta: #B31942; --cta-dk: #8E142F; --cta-lt: #E0577A;
+  --border: rgba(28,31,36,0.14); --rule: rgba(28,31,36,0.14);
+  --serif: 'Playfair Display', Georgia, serif;
+  --mono: 'IBM Plex Mono', monospace;
+  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --hero-bg: #212E3E;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+a { color: var(--teal); }
+.masthead { background: var(--hero-bg); padding: 14px 6vw; display: flex; justify-content: center; }
+.masthead img { height: 34px; width: auto; display: block; }
+.hero { background: var(--hero-bg); color: var(--bg); padding: 2.5rem 6vw 3rem; border-top: 1px solid rgba(255,255,255,0.08); }
+.hero-inner, .main-inner { max-width: 760px; margin: 0 auto; }
+.eyebrow { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(242,237,228,0.55); margin-bottom: 1rem; }
+.hero h1 { font-family: var(--serif); font-weight: 900; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 1rem; }
+.hero p { font-size: 1.0625rem; font-weight: 300; color: rgba(242,237,228,0.82); max-width: 620px; }
+main { padding: 2.5rem 6vw 4rem; }
+.card { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 1.75rem 1.5rem; }
+.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem; }
+.full { grid-column: 1 / -1; }
+.field label { display: block; font-family: var(--mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 0.4rem; }
+.field .opt { font-weight: 400; color: var(--ink-3); text-transform: none; letter-spacing: 0; font-family: var(--sans); font-size: 0.75rem; }
+.field input, .field select, .field textarea { width: 100%; font-family: var(--sans); font-size: 1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 0.7rem 0.8rem; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--teal); outline-offset: 1px; border-color: var(--teal); }
+.field textarea { min-height: 96px; resize: vertical; }
+.field .field-error { display: none; color: var(--cta); font-size: 0.8125rem; margin-top: 0.35rem; }
+.field.invalid .field-error { display: block; }
+.field.invalid input, .field.invalid select { border-color: var(--cta); background: #fff; }
+.radio-row { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; padding-top: 0.2rem; }
+.radio-row label { font-family: var(--sans); font-size: 0.95rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); display: inline-flex; align-items: center; gap: 0.4rem; margin: 0; white-space: nowrap; }
+fieldset.cond { border: 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; margin-top: 0.25rem; display: none; }
+fieldset.cond.on { display: grid; }
+fieldset.cond legend { font-family: var(--mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); padding-right: 0.75rem; }
+.honey { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.notice { font-size: 0.875rem; color: var(--ink-2); background: var(--bg-2); border-left: 3px solid var(--teal); padding: 0.75rem 1rem; margin-top: 1.25rem; }
+.actions { margin-top: 1.25rem; display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+.btn { font-family: var(--mono); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; background: var(--cta); color: #fff; border: 1px solid var(--cta); border-radius: 3px; padding: 0.9rem 1.6rem; cursor: pointer; text-decoration: none; display: inline-block; }
+.btn:hover { background: var(--cta-dk); border-color: var(--cta-dk); }
+.btn[disabled] { opacity: 0.6; cursor: wait; }
+.error { display: none; color: var(--cta); font-size: 0.925rem; }
+.error.on { display: block; }
+.privacy { font-size: 0.8125rem; color: var(--ink-3); }
+#thanks { display: none; }
+#thanks.on { display: block; }
+#thanks h2 { font-family: var(--serif); font-size: clamp(1.6rem, 4.5vw, 2.25rem); font-weight: 900; letter-spacing: -0.01em; margin-bottom: 0.75rem; }
+#thanks > p { color: var(--ink-2); margin-bottom: 1.5rem; }
+.tours { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.tour { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 0.4rem; transition: border-color .15s, background .15s; }
+.tour:hover { border-color: var(--teal); background: var(--bg-2); }
+.tour.suggested { border: 2px solid var(--teal); }
+.tour .name { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; color: var(--ink); }
+.tour .go { font-family: var(--mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin-top: auto; padding-top: 0.5rem; }
+.tour .tag { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
+.ceo-link { display: none; color: var(--ink-2); }
+.ceo-link.on { display: block; }
+footer { border-top: 1px solid var(--rule); padding: 1.75rem 6vw 2.5rem; font-size: 0.8125rem; color: var(--ink-2); }
+footer .footer-inner { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.75rem; }
+footer .links { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; }
+footer .links a { color: var(--ink-2); }
+@media (max-width: 640px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .tours { grid-template-columns: 1fr; }
+  .card { padding: 1.25rem 1rem; }
+  .btn { width: 100%; text-align: center; }
+}
+/* Small phones (e.g. 360px Android): keep the button label on one line and the 304px reCAPTCHA widget inside the card */
+@media (max-width: 400px) {
+  .btn { letter-spacing: 0.06em; padding-left: 1rem; padding-right: 1rem; }
+  .g-recaptcha { transform: scale(0.9); transform-origin: 0 0; margin-bottom: -8px; }
+}
+@media (max-width: 340px) {
+  .g-recaptcha { transform: scale(0.8); margin-bottom: -16px; }
+}
+</style>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WV8WXQ"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+
+<div class="masthead"><a href="/"><img src="/assets/iRemedy_Logo_White_Text.png" alt="iRemedy"></a></div>
+
+<section class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">// Product walkthroughs</div>
+    <h1>See how iRemedy works.</h1>
+    <p>Tell us about your organization, then choose a walkthrough of MetaCommerce, MetaPharma, or TheTradeSpy.ai.</p>
+  </div>
+</section>
+
+<main>
+  <div class="main-inner">
+
+    <form id="learn-form" class="card" novalidate>
+      <div class="honey" aria-hidden="true"><label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
+
+      <div class="form-grid">
+        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-title">Title</label><input id="f-title" name="title" type="text" autocomplete="organization-title" required></div>
+        <div class="field"><label for="f-org">Organization</label><input id="f-org" name="organization" type="text" autocomplete="organization" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
+        <div class="field"><label for="f-type">Organization type</label>
+          <select id="f-type" name="type" required>
+            <option value="">Select...</option>
+            <option>503A pharmacy</option>
+            <option>Manufacturer</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field full"><label for="f-interest">Which walkthrough interests you?</label>
+          <select id="f-interest" name="interest" required>
+            <option value="">Select...</option>
+            <option value="metacommerce">MetaCommerce</option>
+            <option value="metapharma">MetaPharma</option>
+            <option value="tradespy">TheTradeSpy.ai</option>
+            <option value="notsure">Not sure</option>
+          </select>
+        </div>
+
+        <fieldset class="cond form-grid full" data-for="503A pharmacy">
+          <legend>About your pharmacy</legend>
+          <div class="field"><label for="p-states">States where licensed <span class="opt">(optional)</span></label><input id="p-states" data-label="States where licensed" type="text"></div>
+          <div class="field"><label for="p-sites">Number of sites <span class="opt">(optional)</span></label><input id="p-sites" data-label="Number of sites" type="number" min="1" inputmode="numeric"></div>
+          <div class="field"><label for="p-apis">APIs of interest <span class="opt">(optional)</span></label><input id="p-apis" data-label="APIs of interest" type="text"></div>
+          <div class="field"><label for="p-system">Current pharmacy system <span class="opt">(optional)</span></label><input id="p-system" data-label="Current pharmacy system" type="text"></div>
+          <div class="field full"><label>Sterile / non-sterile <span class="opt">(optional)</span></label>
+            <div class="radio-row" data-label="Sterile / non-sterile">
+              <label><input type="radio" name="p-sterile" value="Sterile"> Sterile</label>
+              <label><input type="radio" name="p-sterile" value="Non-sterile"> Non-sterile</label>
+              <label><input type="radio" name="p-sterile" value="Both"> Both</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="cond form-grid full" data-for="Manufacturer">
+          <legend>About your company</legend>
+          <div class="field"><label for="m-country">Country <span class="opt">(optional)</span></label><input id="m-country" data-label="Country" type="text" autocomplete="country-name"></div>
+          <div class="field"><label for="m-products">Products or APIs <span class="opt">(optional)</span></label><input id="m-products" data-label="Products or APIs" type="text"></div>
+          <div class="field"><label>FDA registration <span class="opt">(optional)</span></label>
+            <div class="radio-row" data-label="FDA registration">
+              <label><input type="radio" name="m-fda" value="Yes"> Yes</label>
+              <label><input type="radio" name="m-fda" value="No"> No</label>
+              <label><input type="radio" name="m-fda" value="In progress"> In progress</label>
+            </div>
+          </div>
+          <div class="field"><label>DMF on file <span class="opt">(optional)</span></label>
+            <div class="radio-row" data-label="DMF on file">
+              <label><input type="radio" name="m-dmf" value="Yes"> Yes</label>
+              <label><input type="radio" name="m-dmf" value="No"> No</label>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="cond form-grid full" data-for="Other">
+          <legend>About your organization</legend>
+          <div class="field full"><label for="o-interest">Products or categories of interest, or what you make or buy <span class="opt">(optional)</span></label><input id="o-interest" data-label="Products or categories of interest" type="text"></div>
+        </fieldset>
+
+        <div class="field full"><label for="f-comments">Comments <span class="opt">(optional)</span></label><textarea id="f-comments" name="comments"></textarea></div>
+      </div>
+
+      <p class="notice">Please do not include any patient information. Forms collect business contacts only.</p>
+
+      <div class="actions">
+        <div class="g-recaptcha" data-sitekey="6LcpuOMqAAAAAIpF9gmfS2U6IraI0o4vdl9c8jVX"></div>
+        <p id="form-error" class="error" role="alert"></p>
+        <button type="submit" class="btn" id="submit-btn">Continue to walkthroughs&nbsp;→</button>
+        <p class="privacy">We use the information you submit to follow up on your request, as described in our <a href="/privacy-policy">Privacy Policy</a>.</p>
+      </div>
+    </form>
+
+    <section id="thanks" aria-live="polite" tabindex="-1">
+      <p id="test-banner" class="notice" hidden>Test mode: this form was not sent. Leads are only sent from iremedy.com.</p>
+      <h2>Thank you.</h2>
+      <p>A member of our team will contact you. While you wait, choose a walkthrough below.</p>
+      <div class="tours">
+        <a class="tour" data-tour="metacommerce" href="/learn/metacommerce"><span class="tag">Supply chain platform</span><span class="name">MetaCommerce</span><span class="go">Open walkthrough →</span></a>
+        <a class="tour" data-tour="metapharma" href="/learn/metapharma"><span class="tag">Pharmacy operating system</span><span class="name">MetaPharma</span><span class="go">Open walkthrough →</span></a>
+        <a class="tour" data-tour="tradespy" href="/learn/tradespy"><span class="tag">Sourcing intelligence</span><span class="name">TheTradeSpy.ai</span><span class="go">Open walkthrough →</span></a>
+      </div>
+      <p class="ceo-link" id="ceo-thanks">You can also read our CEO's statement on commercial-grade supply for compounding. <a href="/ceo-statement">Read the statement →</a></p>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <p>iRemedy does not provide legal or regulatory advice. Compliance responsibility rests with the licensed pharmacy. Products are sold to licensed and qualified buyers only.</p>
+    <p class="links">© 2026 iRemedy Healthcare Companies, Inc. · <a class="ceo-link-inline" href="/ceo-statement" hidden>CEO Statement</a><span class="ceo-sep" hidden> · </span><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms-of-use">Terms of Use</a> · <a href="#" onclick="return iremedyCookieSettings();">Cookie Settings</a> · <a href="/">iremedy.com</a></p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  // Flip to true once /ceo-statement is published (copy pending Tony).
+  var CEO_STATEMENT_LIVE = true;
+
+  var TOUR_LABELS = { metacommerce: 'MetaCommerce', metapharma: 'MetaPharma', tradespy: 'TheTradeSpy.ai', notsure: 'Not sure' };
+  var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
+  var DONE_KEY = 'iremedy_learn_submitted';
+
+  // Test mode on the staging demo and local dev: reCAPTCHA stays visible but is not required,
+  // and nothing is sent (those hosts have no mailer). Production always requires reCAPTCHA and sends.
+  var TEST_HOSTS = ['iremedy-demo.iremedy-website-v9.workers.dev', 'localhost', '127.0.0.1'];
+  var TEST_MODE = TEST_HOSTS.indexOf(location.hostname) !== -1;
+
+  var form = document.getElementById('learn-form');
+  var typeSel = document.getElementById('f-type');
+  var errBox = document.getElementById('form-error');
+  var btn = document.getElementById('submit-btn');
+  var thanks = document.getElementById('thanks');
+
+  // UTM values: read from the URL, keep for the session so they survive a reload.
+  var params = new URLSearchParams(location.search);
+  var utm = {};
+  UTM_KEYS.forEach(function (k) {
+    var v = params.get(k);
+    try {
+      if (v) sessionStorage.setItem('learn_' + k, v); else v = sessionStorage.getItem('learn_' + k);
+    } catch (e) {}
+    if (v) utm[k] = v.slice(0, 100);
+  });
+
+  if (CEO_STATEMENT_LIVE) {
+    document.getElementById('ceo-thanks').classList.add('on');
+    document.querySelector('.ceo-link-inline').hidden = false;
+    document.querySelector('.ceo-sep').hidden = false;
+  }
+
+  function showConditional() {
+    var t = typeSel.value;
+    document.querySelectorAll('fieldset.cond').forEach(function (fs) {
+      fs.classList.toggle('on', fs.getAttribute('data-for') === t);
+    });
+  }
+  typeSel.addEventListener('change', showConditional);
+  showConditional();
+
+  function conditionalLines() {
+    var fs = document.querySelector('fieldset.cond.on');
+    if (!fs) return [];
+    var lines = [];
+    fs.querySelectorAll('input[data-label]').forEach(function (i) {
+      if (i.value.trim()) lines.push(i.getAttribute('data-label') + ': ' + i.value.trim());
+    });
+    fs.querySelectorAll('.radio-row[data-label]').forEach(function (row) {
+      var c = row.querySelector('input:checked');
+      if (c) lines.push(row.getAttribute('data-label') + ': ' + c.value);
+    });
+    return lines;
+  }
+
+  function showThanks(interest) {
+    form.style.display = 'none';
+    document.querySelectorAll('.tour').forEach(function (a) {
+      a.classList.toggle('suggested', a.getAttribute('data-tour') === interest);
+    });
+    thanks.classList.add('on');
+    thanks.focus();
+    window.scrollTo(0, 0);
+  }
+
+  // A visitor who already submitted in this session goes straight to the walkthrough choice.
+  try {
+    var done = sessionStorage.getItem(DONE_KEY);
+    if (done) showThanks(done);
+  } catch (e) {}
+
+  // Inline error under a required field; cleared as soon as the visitor fixes it.
+  function setFieldError(el, msg) {
+    var field = el.closest('.field');
+    var box = field.querySelector('.field-error');
+    if (!box) {
+      box = document.createElement('p');
+      box.className = 'field-error';
+      box.id = el.id + '-error';
+      box.setAttribute('role', 'alert');
+      field.appendChild(box);
+    }
+    box.textContent = msg;
+    field.classList.toggle('invalid', !!msg);
+    if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', box.id); }
+    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
+  }
+  form.querySelectorAll('[required]').forEach(function (el) {
+    var clear = function () {
+      if (el.closest('.field').classList.contains('invalid') && el.value.trim() && (el.type !== 'email' || el.checkValidity())) {
+        setFieldError(el, '');
+        if (!form.querySelector('.field.invalid')) errBox.classList.remove('on');
+      }
+    };
+    el.addEventListener('input', clear);
+    el.addEventListener('change', clear);
+  });
+
+  function fail(msg) {
+    errBox.textContent = msg;
+    errBox.classList.add('on');
+    btn.disabled = false;
+    btn.textContent = 'Continue to walkthroughs\u00a0→';
+  }
+
+  form.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    errBox.classList.remove('on');
+
+    var email = document.getElementById('f-email');
+    var invalid = [];
+    form.querySelectorAll('[required]').forEach(function (el) {
+      var msg = '';
+      if (!el.value.trim()) msg = 'This field is required.';
+      else if (el === email && !email.checkValidity()) msg = 'Please enter a valid email address.';
+      setFieldError(el, msg);
+      if (msg) invalid.push(el);
+    });
+    if (invalid.length) {
+      invalid[0].focus();
+      return fail(invalid.length === 1 ? 'Please correct the highlighted field.' : 'Please correct the ' + invalid.length + ' highlighted fields.');
+    }
+
+    var token = '';
+    try { token = (window.grecaptcha && window.grecaptcha.getResponse) ? window.grecaptcha.getResponse() : ''; } catch (e) {}
+    if (!token && !TEST_MODE) return fail('Please complete the reCAPTCHA check.');
+
+    var interest = document.getElementById('f-interest').value;
+    var source = utm.utm_source ? utm.utm_source.toUpperCase() : 'Website';
+
+    var lines = ['Source: /learn (' + source + ')'];
+    lines.push('Walkthrough interest: ' + TOUR_LABELS[interest]);
+    lines = lines.concat(conditionalLines());
+    var comments = document.getElementById('f-comments').value.trim();
+    if (comments) lines.push('Comments: ' + comments);
+    var utmLine = UTM_KEYS.filter(function (k) { return utm[k]; }).map(function (k) { return k + '=' + utm[k]; }).join(', ');
+    lines.push('UTM: ' + (utmLine || 'none'));
+
+    var body = new URLSearchParams();
+    body.set('_honey', form.querySelector('[name="_honey"]').value);
+    body.set('name', document.getElementById('f-name').value.trim());
+    body.set('email', email.value.trim());
+    body.set('phone', document.getElementById('f-phone').value.trim());
+    body.set('organization', document.getElementById('f-org').value.trim());
+    body.set('title', document.getElementById('f-title').value.trim());
+    body.set('type', typeSel.value);
+    body.set('topic', source + ' · ' + TOUR_LABELS[interest]);
+    body.set('message', lines.join(' | '));
+    body.set('g-recaptcha-response', token);
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    if (TEST_MODE) {
+      console.info('[learn test mode] lead not sent. Payload:', Object.fromEntries(body));
+      try { sessionStorage.setItem(DONE_KEY, interest); } catch (e) {}
+      document.getElementById('test-banner').hidden = false;
+      return showThanks(interest);
+    }
+
+    fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+      body: body.toString(),
+      credentials: 'same-origin'
+    }).then(function (res) {
+      if (res.status === 403) {
+        if (window.grecaptcha) window.grecaptcha.reset();
+        return fail('The reCAPTCHA check failed. Please try again.');
+      }
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      try { sessionStorage.setItem(DONE_KEY, interest); } catch (e) {}
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'learn_form_submitted', walkthrough_interest: interest, utm_content: utm.utm_content || '' });
+      if (typeof window.clarity === 'function') {
+        window.clarity('set', 'learn_form', 'submitted');
+        if (utm.utm_content) window.clarity('set', 'utm_content', utm.utm_content);
+      }
+      showThanks(interest);
+    }).catch(function () {
+      fail('Something went wrong sending the form. Please try again, or email sales@iremedy.com.');
+    });
+  });
+})();
+</script>
+<script src="/assets/cookie-consent.js" defer></script>
+</body>
+</html>
