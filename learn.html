@@ -13,95 +13,133 @@ j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
 <!-- End Google Tag Manager -->
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Product Walkthroughs | iRemedy Healthcare</title>
-<!-- First version for QR validation before A4M printing: keep out of search results until copy is approved. Remove this line at launch. -->
+<title>Learning Center | iRemedy Healthcare</title>
+<!-- Keep out of search results until the copy (CEO letter included) is approved. Remove this line at launch. -->
 <meta name="robots" content="noindex">
-<meta name="description" content="Request access to iRemedy product walkthroughs: MetaCommerce, MetaPharma, and TheTradeSpy.ai.">
+<meta name="description" content="iRemedy Learning Center: distribution services for manufacturers and pharmacies, and self-paced walkthroughs of MetaPharma, MetaCommerce, and TheTradeSpy.ai.">
 <link rel="canonical" href="https://iremedy.com/learn">
 <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #f2ede4; --bg-2: #ede8df; --bg-3: #e6e0d5;
-  --ink: #212E3E; --ink-2: #3D4D5E; --ink-3: #6b7280;
-  --teal: #0064A5; --teal-dk: #004E85;
-  --cta: #B31942; --cta-dk: #8E142F; --cta-lt: #E0577A;
-  --border: rgba(28,31,36,0.14); --rule: rgba(28,31,36,0.14);
+  --bg: #F2EDE4; --bg-2: #EDE8DF;
+  --ink: #212E3E; --ink-2: #3D4D5E; --ink-3: #6B7280;
+  --teal: #0064A5; --gold: #C5A44E; --gold-dk: #6B5A1E;
+  --cream: #F2EDE4; --cream-2: #D9D3C7;
+  --line: rgba(33,46,62,.11); --line-2: rgba(33,46,62,.2); --line-dk: rgba(242,237,228,.18);
   --serif: 'Playfair Display', Georgia, serif;
-  --mono: 'IBM Plex Mono', monospace;
-  --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --hero-bg: #212E3E;
+  --mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --sans: 'Inter', Calibri, Arial, sans-serif;
+  --pad-x: clamp(20px, 5vw, 80px);
 }
-* { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: var(--sans); background: var(--bg); color: var(--ink); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.7; -webkit-font-smoothing: antialiased; }
 a { color: var(--teal); }
-.masthead { background: var(--hero-bg); padding: 14px 6vw; display: flex; justify-content: center; }
-.masthead img { height: 34px; width: auto; display: block; }
-.hero { background: var(--hero-bg); color: var(--bg); padding: 2.5rem 6vw 3rem; border-top: 1px solid rgba(255,255,255,0.08); }
-.hero-inner, .main-inner { max-width: 760px; margin: 0 auto; }
-.eyebrow { font-family: var(--mono); font-size: 0.75rem; font-weight: 500; letter-spacing: 0.24em; text-transform: uppercase; color: rgba(242,237,228,0.55); margin-bottom: 1rem; }
-.hero h1 { font-family: var(--serif); font-weight: 900; font-size: clamp(2rem, 6vw, 3.25rem); line-height: 1.08; letter-spacing: -0.02em; margin-bottom: 1rem; }
-.hero p { font-size: 1.0625rem; font-weight: 300; color: rgba(242,237,228,0.82); max-width: 620px; }
-main { padding: 2.5rem 6vw 4rem; }
-.card { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 1.75rem 1.5rem; }
-.form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem 1.25rem; }
-.full { grid-column: 1 / -1; }
-.field label { display: block; font-family: var(--mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-2); margin-bottom: 0.4rem; }
-.field .opt { font-weight: 400; color: var(--ink-3); text-transform: none; letter-spacing: 0; font-family: var(--sans); font-size: 0.75rem; }
-.field input, .field select, .field textarea { width: 100%; font-family: var(--sans); font-size: 1rem; color: var(--ink); background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 0.7rem 0.8rem; }
-.field input:focus, .field select:focus, .field textarea:focus { outline: 2px solid var(--teal); outline-offset: 1px; border-color: var(--teal); }
-.field textarea { min-height: 96px; resize: vertical; }
-.field .field-error { display: none; color: var(--cta); font-size: 0.8125rem; margin-top: 0.35rem; }
-.field.invalid .field-error { display: block; }
-.field.invalid input, .field.invalid select { border-color: var(--cta); background: #fff; }
-.radio-row { display: flex; flex-wrap: wrap; gap: 0.5rem 1.25rem; padding-top: 0.2rem; }
-.radio-row label { font-family: var(--sans); font-size: 0.95rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--ink); display: inline-flex; align-items: center; gap: 0.4rem; margin: 0; white-space: nowrap; }
-fieldset.cond { border: 0; border-top: 1px solid var(--rule); padding-top: 1.25rem; margin-top: 0.25rem; display: none; }
-fieldset.cond.on { display: grid; }
-fieldset.cond legend { font-family: var(--mono); font-size: 0.7rem; font-weight: 600; letter-spacing: 0.2em; text-transform: uppercase; color: var(--teal); padding-right: 0.75rem; }
-.honey { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
-.notice { font-size: 0.875rem; color: var(--ink-2); background: var(--bg-2); border-left: 3px solid var(--teal); padding: 0.75rem 1rem; margin-top: 1.25rem; }
-.actions { margin-top: 1.25rem; display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
-.btn { font-family: var(--mono); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; background: var(--cta); color: #fff; border: 1px solid var(--cta); border-radius: 3px; padding: 0.9rem 1.6rem; cursor: pointer; text-decoration: none; display: inline-block; }
-.btn:hover { background: var(--cta-dk); border-color: var(--cta-dk); }
-.btn[disabled] { opacity: 0.6; cursor: wait; }
-.error { display: none; color: var(--cta); font-size: 0.925rem; }
-.error.on { display: block; }
-.privacy { font-size: 0.8125rem; color: var(--ink-3); }
-#thanks { display: none; }
-#thanks.on { display: block; }
-#thanks h2 { font-family: var(--serif); font-size: clamp(1.6rem, 4.5vw, 2.25rem); font-weight: 900; letter-spacing: -0.01em; margin-bottom: 0.75rem; }
-#thanks > p { color: var(--ink-2); margin-bottom: 1.5rem; }
-.tours { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
-.tour { background: #fff; border: 1px solid var(--border); border-radius: 8px; padding: 1.25rem; text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 0.4rem; transition: border-color .15s, background .15s; }
-.tour:hover { border-color: var(--teal); background: var(--bg-2); }
-.tour.suggested { border: 2px solid var(--teal); }
-.tour .name { font-family: var(--serif); font-size: 1.25rem; font-weight: 700; color: var(--ink); }
-.tour .go { font-family: var(--mono); font-size: 0.72rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); margin-top: auto; padding-top: 0.5rem; }
-.tour .tag { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--teal); }
-.ceo-link { display: none; color: var(--ink-2); }
-.ceo-link.on { display: block; }
-footer { border-top: 1px solid var(--rule); padding: 1.75rem 6vw 2.5rem; font-size: 0.8125rem; color: var(--ink-2); }
-footer .footer-inner { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 0.75rem; }
-footer .links { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; }
-footer .links a { color: var(--ink-2); }
+a:hover { color: var(--ink); }
+img { max-width: 100%; }
+.wrap { max-width: 1120px; margin: 0 auto; }
+.eyebrow { font: 500 12px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--teal); }
+.eyebrow.gold { color: var(--gold); }
+h1, h2, h3 { font-family: var(--serif); font-weight: 500; margin: 0; }
+p { margin: 0; }
+
+/* Hero */
+.hero { background: var(--ink); color: var(--cream); text-align: center; padding: clamp(20px,3vw,32px) var(--pad-x) 0; }
+.logo-link { display: inline-flex; align-items: center; min-height: 44px; }
+.logo-link img { height: 34px; width: auto; display: block; transform: translateX(-7%); /* optical centring: the blue cross reads darker than the white wordmark */ }
+.hero .eyebrow { margin-top: clamp(24px,3.5vw,40px); display: flex; align-items: center; justify-content: center; gap: 14px; }
+.hero .eyebrow::before, .hero .eyebrow::after { content: ""; width: 48px; height: 1px; background: rgba(197,164,78,.55); }
+.hero h1 { margin-top: 16px; font-size: clamp(48px,8.4vw,96px); line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+.hero .tagline { margin: 20px auto 0; font: 400 clamp(24px,3vw,34px)/1.3 var(--serif); letter-spacing: -.01em; color: var(--cream); text-wrap: balance; }
+.hero .tagline em { font-style: normal; }
+.trust { margin-top: clamp(44px,6vw,72px); border-top: 1px solid var(--line-dk); display: grid; grid-template-columns: repeat(4,1fr); }
+.trust > div { padding: 20px 8px 24px; display: flex; flex-direction: column; gap: 4px; }
+.trust b { font: 500 12px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cream); }
+.trust span { font: 400 10px/1.4 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--cream-2); opacity: .75; }
 @media (max-width: 640px) {
-  .form-grid { grid-template-columns: 1fr; }
-  .tours { grid-template-columns: 1fr; }
-  .card { padding: 1.25rem 1rem; }
-  .btn { width: 100%; text-align: center; }
+  .trust { grid-template-columns: repeat(2,1fr); }
+  .trust > div:nth-child(-n+2) { border-bottom: 1px solid var(--line-dk); }
+  .trust > div:nth-child(odd) { border-right: 1px solid var(--line-dk); }
+  .trust span { white-space: nowrap; letter-spacing: .06em; }
 }
-/* Small phones (e.g. 360px Android): keep the button label on one line and the 304px reCAPTCHA widget inside the card */
-@media (max-width: 400px) {
-  .btn { letter-spacing: 0.06em; padding-left: 1rem; padding-right: 1rem; }
-  .g-recaptcha { transform: scale(0.9); transform-origin: 0 0; margin-bottom: -8px; }
+
+/* Sections */
+.section { padding: clamp(48px,7vw,96px) var(--pad-x); }
+.section.alt { background: var(--bg-2); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.section.tech { padding-top: clamp(40px,5.5vw,72px); padding-bottom: clamp(40px,5.5vw,72px); }
+
+/* CEO statement */
+.ceo-head { max-width: 760px; margin-bottom: clamp(28px,3.5vw,44px); }
+.ceo-head h2 { margin-top: 12px; font-size: clamp(32px,3.8vw,46px); line-height: 1.1; letter-spacing: -.015em; text-wrap: balance; }
+.letter { background: #FAF6EF; border-top: 3px solid var(--gold); box-shadow: 0 10px 30px rgba(33,46,62,.08), 0 1px 2px rgba(33,46,62,.06); padding: clamp(28px,4.2vw,52px); display: flex; flex-direction: column; gap: 18px; }
+.letter .lead { font: 400 clamp(21px,2.3vw,27px)/1.45 var(--serif); color: var(--ink); text-wrap: pretty; }
+.letter p { color: var(--ink-2); text-wrap: pretty; }
+.letter .signature { margin-top: 10px; padding-top: 22px; border-top: 1px solid var(--line-2); font: italic 400 24px/1.2 var(--serif); color: var(--ink); }
+.letter .signature span { display: block; margin-top: 8px; font: 400 11px/1.4 var(--mono); font-style: normal; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-3); }
+.letter-body { display: flex; flex-direction: column; gap: 18px; position: relative; }
+@media (max-width: 899px) {
+  .letter-body { gap: 16px; }
+  .letter-body p { font-size: 15px; line-height: 1.65; }
 }
-@media (max-width: 340px) {
-  .g-recaptcha { transform: scale(0.8); margin-bottom: -16px; }
+@media (min-width: 900px) {
+  .letter { padding: clamp(44px,5vw,64px) clamp(44px,6vw,80px); }
+  .letter-body { gap: 22px; }
+  .letter-body p { font-size: 16px; line-height: 1.7; }
+}
+.letter .letter-title { font: 500 clamp(24px,2.6vw,30px)/1.25 var(--serif); letter-spacing: -.01em; color: var(--ink); text-wrap: balance; }
+
+/* Distribution services */
+.section h2.big { margin-top: 12px; font-size: clamp(34px,4.6vw,54px); line-height: 1.08; letter-spacing: -.02em; }
+.grid-services { margin-top: clamp(24px,3.5vw,40px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,340px),1fr)); gap: clamp(16px,2vw,24px); }
+.tile-service { background: var(--ink); color: var(--cream); padding: clamp(28px,3.6vw,48px); display: flex; flex-direction: column; gap: 16px; min-height: clamp(300px,30vw,380px); }
+.tile-service h3 { font-size: clamp(30px,3.4vw,42px); line-height: 1.1; letter-spacing: -.015em; }
+.tile-service p { font-size: 17px; line-height: 1.65; text-wrap: pretty; }
+.btn-gold { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 10px; min-height: 52px; padding: 0 26px; background: var(--gold); color: var(--ink); font: 600 15px var(--sans); text-decoration: none; transition: background .15s; }
+.btn-gold:hover, .btn-gold:focus-visible { background: var(--cream); color: var(--ink); }
+.link-more { margin-top: auto; padding-top: 22px; border-top: 1px solid var(--line-dk); display: flex; justify-content: flex-end; }
+.link-more a { display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--gold); font: 600 15px var(--sans); text-decoration: none; transition: color .15s; }
+.link-more a span { transition: transform .15s; }
+.link-more a:hover, .link-more a:focus-visible { color: var(--cream); }
+.link-more a:hover span, .link-more a:focus-visible span { transform: translateX(3px); }
+
+/* Tech stack */
+.section.tech h2 { margin-top: 10px; font-size: clamp(26px,3vw,34px); line-height: 1.15; letter-spacing: -.015em; }
+.grid-tech { margin-top: clamp(18px,2.4vw,28px); display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%,260px),1fr)); gap: clamp(12px,1.6vw,20px); }
+.tile-tech { position: relative; background: #FAF6EF; border-top: 3px solid var(--gold); box-shadow: 0 10px 30px rgba(33,46,62,.08), 0 1px 2px rgba(33,46,62,.06); padding: 28px 24px 26px; display: flex; flex-direction: column; gap: 12px; transition: box-shadow .2s, transform .2s; }
+.tile-tech:hover { box-shadow: 0 16px 40px rgba(33,46,62,.13), 0 1px 2px rgba(33,46,62,.06); transform: translateY(-2px); }
+.tile-tech .num { font: 500 11px/1.4 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--gold-dk); }
+.tile-tech h3 { font-size: 28px; line-height: 1.15; letter-spacing: -.01em; }
+.tile-tech p { font-size: 15px; line-height: 1.65; color: var(--ink-2); text-wrap: pretty; }
+.btn-play { margin-top: auto; padding-top: 18px; align-self: flex-start; display: inline-flex; align-items: center; gap: 12px; min-height: 44px; color: var(--ink); font: 500 19px/1 var(--serif); text-decoration: none; }
+.btn-play .disc { flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 3px rgba(197,164,78,.45); display: flex; align-items: center; justify-content: center; transition: background .15s, box-shadow .15s; }
+.btn-play .disc svg { width: 12px; height: 12px; fill: var(--gold); margin-left: 2px; }
+.btn-play:hover, .btn-play:focus-visible { color: var(--teal); }
+.btn-play:hover .disc, .btn-play:focus-visible .disc { background: var(--teal); box-shadow: 0 0 0 3px rgba(0,100,165,.25); }
+.btn-play:hover .disc svg, .btn-play:focus-visible .disc svg { fill: var(--cream); }
+
+/* Contact */
+.contact { background: var(--ink); color: var(--cream); }
+.contact .row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 28px; }
+.contact .copy { flex: 1 1 320px; min-width: 0; }
+.contact h2 { margin-top: 12px; font-size: clamp(32px,4.4vw,52px); line-height: 1.08; letter-spacing: -.02em; }
+.contact .copy p { margin-top: 14px; max-width: 480px; font-weight: 300; font-size: 17px; text-wrap: pretty; }
+.contact .btn-gold { margin-top: 0; min-height: 56px; padding: 0 32px; font-size: 16px; }
+
+/* Footer */
+footer { background: var(--ink); color: var(--cream-2); border-top: 1px solid var(--line-dk); padding: 32px var(--pad-x) 36px; font-size: 13px; line-height: 1.7; }
+footer .row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 20px 40px; }
+footer a { color: var(--cream-2); }
+footer a:hover { color: var(--cream); }
+footer .links { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: center; }
+footer .links a { min-height: 44px; display: inline-flex; align-items: center; }
+footer .legal { flex-basis: 100%; font: 400 11px/1.6 var(--mono); letter-spacing: .08em; }
+
+@media (max-width: 480px) {
+  .contact .btn-gold { width: 100%; justify-content: center; }
 }
 </style>
 </head>
@@ -111,143 +149,122 @@ footer .links a { color: var(--ink-2); }
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 
-<div class="masthead"><a href="/"><img src="/assets/iRemedy_Logo_White_Text.png" alt="iRemedy"></a></div>
+<header class="hero" id="lc-hero">
+  <div class="wrap">
+    <a class="logo-link" id="lc-logo-home" data-track="lc-logo-home" href="/"><img src="/assets/iRemedy_Logo_White_Text.png" alt="iRemedy"></a>
+    <div class="eyebrow gold">iRemedy Healthcare</div>
+    <h1>Learning Center</h1>
+    <p class="tagline">Direct from manufacturer. <em>Verified at the source.</em></p>
+    <div class="trust">
+      <div><b>50-State Licensed</b></div>
+      <div><b>DSCSA Compliant</b></div>
+      <div><b>12 U.S. Patents</b><span>10 granted, 2 pending</span></div>
+      <div><b>UPS Healthcare</b><span>Logistics</span></div>
+    </div>
+  </div>
+</header>
 
-<section class="hero">
-  <div class="hero-inner">
-    <div class="eyebrow">// Product walkthroughs</div>
-    <h1>See how iRemedy works.</h1>
-    <p>Tell us about your organization, then choose a walkthrough of MetaCommerce, MetaPharma, or TheTradeSpy.ai.</p>
+<main>
+<section class="section" id="lc-ceo-statement">
+  <div class="wrap">
+    <div class="ceo-head">
+      <div class="eyebrow">// 01 — From the CEO</div>
+      <h2>Note from our CEO</h2>
+    </div>
+    <div class="ceo-body">
+      <!-- CEO letter: Tony Paquin version, 2026-12-08. -->
+      <div class="letter">
+        <div class="letter-body" id="letter-body">
+        <p>At iRemedy we have been an advocate of a manufactured direct, compliant drug supply chain for over a decade. We have imported one billion drugs and medical device products through our carefully managed global infrastructure. We have advised and supplied federal government agencies, state governments, and thousands of healthcare providers and pharmacies.</p>
+        <p>The peptide / GLP-1 market has advanced to the point where the way these products reach a pharmacy matters as much as the ingredient itself. Government rules demand that the supply chain for peptide APIs is quality controlled and certified from source ingredients through manufacturing, distribution and compounding to the end user.</p>
+        <p>Much of the 503A market has not worked that way. A large share of peptide supply has moved through a gray market, through channels where the source was unclear, the manufacturer unknown, and the controls weaker than a pharmacy would accept for any other medicine.</p>
+        <p>The work ahead is to bring the 503A market up to commercial and pharmaceutical industry standards. When a national pharmacy chain stocks a branded medicine, it relies upon an established, regulated global supply chain that clearly tracks products through the distribution process. Compounding pharmacies must have the same certainty: a verified, legal source, with the manufacturer identified behind every lot. iRemedy has served providers, compounders, and government agencies for many years, and we are the primary supplier to one of the largest 503A compounding operators in the country. We plan to help the rest of the market meet that standard.</p>
+        <p>We invite 503A pharmacies, manufacturers, and others working in this market to learn about our drug distribution approach and how we assure quality every step of the way. We welcome the conversation.</p>
+        <div class="signature">Tony Paquin<span>Chief Executive Officer, iRemedy</span></div>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<main>
-  <div class="main-inner">
-
-    <form id="learn-form" class="card" novalidate>
-      <div class="honey" aria-hidden="true"><label>Leave this field empty<input type="text" name="_honey" tabindex="-1" autocomplete="off"></label></div>
-
-      <div class="form-grid">
-        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-        <div class="field"><label for="f-title">Title</label><input id="f-title" name="title" type="text" autocomplete="organization-title" required></div>
-        <div class="field"><label for="f-org">Organization</label><input id="f-org" name="organization" type="text" autocomplete="organization" required></div>
-        <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
-        <div class="field"><label for="f-phone">Phone <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
-        <div class="field"><label for="f-type">Organization type</label>
-          <select id="f-type" name="type" required>
-            <option value="">Select...</option>
-            <option>503A pharmacy</option>
-            <option>Manufacturer</option>
-            <option>Other</option>
-          </select>
-        </div>
-        <div class="field full"><label for="f-interest">Which walkthrough interests you?</label>
-          <select id="f-interest" name="interest" required>
-            <option value="">Select...</option>
-            <option value="metacommerce">MetaCommerce</option>
-            <option value="metapharma">MetaPharma</option>
-            <option value="tradespy">TheTradeSpy.ai</option>
-            <option value="notsure">Not sure</option>
-          </select>
-        </div>
-
-        <fieldset class="cond form-grid full" data-for="503A pharmacy">
-          <legend>About your pharmacy</legend>
-          <div class="field"><label for="p-states">States where licensed <span class="opt">(optional)</span></label><input id="p-states" data-label="States where licensed" type="text"></div>
-          <div class="field"><label for="p-sites">Number of sites <span class="opt">(optional)</span></label><input id="p-sites" data-label="Number of sites" type="number" min="1" inputmode="numeric"></div>
-          <div class="field"><label for="p-apis">APIs of interest <span class="opt">(optional)</span></label><input id="p-apis" data-label="APIs of interest" type="text"></div>
-          <div class="field"><label for="p-system">Current pharmacy system <span class="opt">(optional)</span></label><input id="p-system" data-label="Current pharmacy system" type="text"></div>
-          <div class="field full"><label>Sterile / non-sterile <span class="opt">(optional)</span></label>
-            <div class="radio-row" data-label="Sterile / non-sterile">
-              <label><input type="radio" name="p-sterile" value="Sterile"> Sterile</label>
-              <label><input type="radio" name="p-sterile" value="Non-sterile"> Non-sterile</label>
-              <label><input type="radio" name="p-sterile" value="Both"> Both</label>
-            </div>
-          </div>
-        </fieldset>
-
-        <fieldset class="cond form-grid full" data-for="Manufacturer">
-          <legend>About your company</legend>
-          <div class="field"><label for="m-country">Country <span class="opt">(optional)</span></label><input id="m-country" data-label="Country" type="text" autocomplete="country-name"></div>
-          <div class="field"><label for="m-products">Products or APIs <span class="opt">(optional)</span></label><input id="m-products" data-label="Products or APIs" type="text"></div>
-          <div class="field"><label>FDA registration <span class="opt">(optional)</span></label>
-            <div class="radio-row" data-label="FDA registration">
-              <label><input type="radio" name="m-fda" value="Yes"> Yes</label>
-              <label><input type="radio" name="m-fda" value="No"> No</label>
-              <label><input type="radio" name="m-fda" value="In progress"> In progress</label>
-            </div>
-          </div>
-          <div class="field"><label>DMF on file <span class="opt">(optional)</span></label>
-            <div class="radio-row" data-label="DMF on file">
-              <label><input type="radio" name="m-dmf" value="Yes"> Yes</label>
-              <label><input type="radio" name="m-dmf" value="No"> No</label>
-            </div>
-          </div>
-        </fieldset>
-
-        <fieldset class="cond form-grid full" data-for="Other">
-          <legend>About your organization</legend>
-          <div class="field full"><label for="o-interest">Products or categories of interest, or what you make or buy <span class="opt">(optional)</span></label><input id="o-interest" data-label="Products or categories of interest" type="text"></div>
-        </fieldset>
-
-        <div class="field full"><label for="f-comments">Comments <span class="opt">(optional)</span></label><textarea id="f-comments" name="comments"></textarea></div>
-      </div>
-
-      <p class="notice">Please do not include any patient information. Forms collect business contacts only.</p>
-
-      <div class="actions">
-        <div class="g-recaptcha" data-sitekey="6LcpuOMqAAAAAIpF9gmfS2U6IraI0o4vdl9c8jVX"></div>
-        <p id="form-error" class="error" role="alert"></p>
-        <button type="submit" class="btn" id="submit-btn">Continue to walkthroughs&nbsp;→</button>
-        <p class="privacy">We use the information you submit to follow up on your request, as described in our <a href="/privacy-policy">Privacy Policy</a>.</p>
-      </div>
-    </form>
-
-    <section id="thanks" aria-live="polite" tabindex="-1">
-      <p id="test-banner" class="notice" hidden>Test mode: this form was not sent. Leads are only sent from iremedy.com.</p>
-      <h2>Thank you.</h2>
-      <p>A member of our team will contact you. While you wait, choose a walkthrough below.</p>
-      <div class="tours">
-        <a class="tour" data-tour="metacommerce" href="/learn/metacommerce"><span class="tag">Supply chain platform</span><span class="name">MetaCommerce</span><span class="go">Open walkthrough →</span></a>
-        <a class="tour" data-tour="metapharma" href="/learn/metapharma"><span class="tag">Pharmacy operating system</span><span class="name">MetaPharma</span><span class="go">Open walkthrough →</span></a>
-        <a class="tour" data-tour="tradespy" href="/learn/tradespy"><span class="tag">Sourcing intelligence</span><span class="name">TheTradeSpy.ai</span><span class="go">Open walkthrough →</span></a>
-      </div>
-      <p class="ceo-link" id="ceo-thanks">You can also read our CEO's statement on commercial-grade supply for compounding. <a href="/ceo-statement">Read the statement →</a></p>
-    </section>
-
+<section class="section alt" id="lc-distribution-services">
+  <div class="wrap">
+    <div class="eyebrow">// 02 — What We Do</div>
+    <h2 class="big">Distribution Services</h2>
+    <div class="grid-services">
+      <article class="tile-service" id="lc-tile-manufacturers">
+        <div class="eyebrow gold">01 — Manufacturers</div>
+        <h3>For Manufacturers</h3>
+        <p>Enter the U.S. market with licensing, logistics, technology, and compliance handled. Delivered as a managed service powered by UPS Healthcare.</p>
+        <div class="link-more"><a id="lc-btn-manufacturers-learn-more" data-track="lc-btn-manufacturers-learn-more" href="/#what-we-do">Learn more <span aria-hidden="true">→</span></a></div>
+      </article>
+      <article class="tile-service" id="lc-tile-pharmacies">
+        <div class="eyebrow gold">02 — Pharmacies</div>
+        <h3>For Pharmacies</h3>
+        <p>Wholesale distribution and API supply built for compounding and independent pharmacy. Buy direct from the manufacturer with transparent pricing.</p>
+        <div class="link-more"><a id="lc-btn-pharmacies-learn-more" data-track="lc-btn-pharmacies-learn-more" href="/pharmacies">Learn more <span aria-hidden="true">→</span></a></div>
+      </article>
+    </div>
   </div>
+</section>
+
+<section class="section tech" id="lc-tech-stack">
+  <div class="wrap">
+    <div class="eyebrow">// 03 — The Platform Behind It</div>
+    <h2>Tech Stack</h2>
+    <div class="grid-tech">
+      <article class="tile-tech" id="lc-tile-metapharma">
+        <div class="num">01 — Platform</div>
+        <h3>MetaPharma</h3>
+        <p>The pharmacy operating system for 503A compounding: prescriptions, compounding, inventory, purchasing, controlled substances, and quality in one place.</p>
+        <a class="btn-play" id="lc-btn-metapharma-walkthrough" data-track="lc-btn-metapharma-walkthrough" href="/learn/metapharma"><span class="disc" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span>See walkthrough</a>
+      </article>
+      <article class="tile-tech" id="lc-tile-metacommerce">
+        <div class="num">02 — Platform</div>
+        <h3>MetaCommerce</h3>
+        <p>One procurement platform for ordering, license verification, DSCSA compliance, and order tracking.</p>
+        <a class="btn-play" id="lc-btn-metacommerce-walkthrough" data-track="lc-btn-metacommerce-walkthrough" href="/learn/metacommerce"><span class="disc" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span>See walkthrough</a>
+      </article>
+      <article class="tile-tech" id="lc-tile-thetradespy">
+        <div class="num">03 — Platform</div>
+        <h3>TheTradeSpy.ai</h3>
+        <p>An autonomous supply chain intelligence platform that verifies country of origin across 129,140 NDCs.</p>
+        <a class="btn-play" id="lc-btn-thetradespy-walkthrough" data-track="lc-btn-thetradespy-walkthrough" href="/learn/tradespy"><span class="disc" aria-hidden="true"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span>See walkthrough</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section contact" id="lc-contact">
+  <div class="wrap row">
+    <div class="copy">
+      <div class="eyebrow gold">// 04 — Contact</div>
+      <h2>Contact Us</h2>
+      <p>Tell us what you need. We respond to qualified inquiries within 1 business day.</p>
+    </div>
+    <a class="btn-gold" id="lc-btn-contact" data-track="lc-btn-contact" href="/contact">Contact Us <span aria-hidden="true">→</span></a>
+  </div>
+</section>
 </main>
 
-<footer>
-  <div class="footer-inner">
-    <p>iRemedy does not provide legal or regulatory advice. Compliance responsibility rests with the licensed pharmacy. Products are sold to licensed and qualified buyers only.</p>
-    <p class="links">© 2026 iRemedy Healthcare Companies, Inc. · <a class="ceo-link-inline" href="/ceo-statement" hidden>CEO Statement</a><span class="ceo-sep" hidden> · </span><a href="/privacy-policy">Privacy Policy</a> · <a href="/terms-of-use">Terms of Use</a> · <a href="#" onclick="return iremedyCookieSettings();">Cookie Settings</a> · <a href="/">iremedy.com</a></p>
+<footer id="lc-footer">
+  <div class="wrap row">
+    <div>1239 SE Indian Street, Unit 112 · Stuart, FL 34994<br><a href="tel:+17729349665">(772) 934-9665</a> · <a href="mailto:sales@iremedy.com">sales@iremedy.com</a></div>
+    <div class="links">
+      <a href="/">iremedy.com</a>
+      <a href="/privacy-policy">Privacy Policy</a>
+      <a href="/terms-of-use">Terms of Use</a>
+      <a href="/ai-policy">AI Policy</a>
+      <a href="#" onclick="return iremedyCookieSettings();">Cookie Settings</a>
+    </div>
+    <div class="legal">© 2026 iRemedy Healthcare Companies, Inc. All rights reserved.</div>
   </div>
 </footer>
 
 <script>
 (function () {
-  'use strict';
-
-  // Flip to true once /ceo-statement is published (copy pending Tony).
-  var CEO_STATEMENT_LIVE = true;
-
-  var TOUR_LABELS = { metacommerce: 'MetaCommerce', metapharma: 'MetaPharma', tradespy: 'TheTradeSpy.ai', notsure: 'Not sure' };
+  // UTM values from the QR code: kept for the session and passed to the dataLayer with each tracked click.
   var UTM_KEYS = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content', 'utm_term'];
-  var DONE_KEY = 'iremedy_learn_submitted';
-
-  // Test mode on the staging demo and local dev: reCAPTCHA stays visible but is not required,
-  // and nothing is sent (those hosts have no mailer). Production always requires reCAPTCHA and sends.
-  var TEST_HOSTS = ['iremedy-demo.iremedy-website-v9.workers.dev', 'localhost', '127.0.0.1'];
-  var TEST_MODE = TEST_HOSTS.indexOf(location.hostname) !== -1;
-
-  var form = document.getElementById('learn-form');
-  var typeSel = document.getElementById('f-type');
-  var errBox = document.getElementById('form-error');
-  var btn = document.getElementById('submit-btn');
-  var thanks = document.getElementById('thanks');
-
-  // UTM values: read from the URL, keep for the session so they survive a reload.
   var params = new URLSearchParams(location.search);
   var utm = {};
   UTM_KEYS.forEach(function (k) {
@@ -258,162 +275,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (v) utm[k] = v.slice(0, 100);
   });
 
-  if (CEO_STATEMENT_LIVE) {
-    document.getElementById('ceo-thanks').classList.add('on');
-    document.querySelector('.ceo-link-inline').hidden = false;
-    document.querySelector('.ceo-sep').hidden = false;
-  }
-
-  function showConditional() {
-    var t = typeSel.value;
-    document.querySelectorAll('fieldset.cond').forEach(function (fs) {
-      fs.classList.toggle('on', fs.getAttribute('data-for') === t);
-    });
-  }
-  typeSel.addEventListener('change', showConditional);
-  showConditional();
-
-  function conditionalLines() {
-    var fs = document.querySelector('fieldset.cond.on');
-    if (!fs) return [];
-    var lines = [];
-    fs.querySelectorAll('input[data-label]').forEach(function (i) {
-      if (i.value.trim()) lines.push(i.getAttribute('data-label') + ': ' + i.value.trim());
-    });
-    fs.querySelectorAll('.radio-row[data-label]').forEach(function (row) {
-      var c = row.querySelector('input:checked');
-      if (c) lines.push(row.getAttribute('data-label') + ': ' + c.value);
-    });
-    return lines;
-  }
-
-  function showThanks(interest) {
-    form.style.display = 'none';
-    document.querySelectorAll('.tour').forEach(function (a) {
-      a.classList.toggle('suggested', a.getAttribute('data-tour') === interest);
-    });
-    thanks.classList.add('on');
-    thanks.focus();
-    window.scrollTo(0, 0);
-  }
-
-  // A visitor who already submitted in this session goes straight to the walkthrough choice.
-  try {
-    var done = sessionStorage.getItem(DONE_KEY);
-    if (done) showThanks(done);
-  } catch (e) {}
-
-  // Inline error under a required field; cleared as soon as the visitor fixes it.
-  function setFieldError(el, msg) {
-    var field = el.closest('.field');
-    var box = field.querySelector('.field-error');
-    if (!box) {
-      box = document.createElement('p');
-      box.className = 'field-error';
-      box.id = el.id + '-error';
-      box.setAttribute('role', 'alert');
-      field.appendChild(box);
-    }
-    box.textContent = msg;
-    field.classList.toggle('invalid', !!msg);
-    if (msg) { el.setAttribute('aria-invalid', 'true'); el.setAttribute('aria-describedby', box.id); }
-    else { el.removeAttribute('aria-invalid'); el.removeAttribute('aria-describedby'); }
-  }
-  form.querySelectorAll('[required]').forEach(function (el) {
-    var clear = function () {
-      if (el.closest('.field').classList.contains('invalid') && el.value.trim() && (el.type !== 'email' || el.checkValidity())) {
-        setFieldError(el, '');
-        if (!form.querySelector('.field.invalid')) errBox.classList.remove('on');
-      }
-    };
-    el.addEventListener('input', clear);
-    el.addEventListener('change', clear);
-  });
-
-  function fail(msg) {
-    errBox.textContent = msg;
-    errBox.classList.add('on');
-    btn.disabled = false;
-    btn.textContent = 'Continue to walkthroughs\u00a0→';
-  }
-
-  form.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    errBox.classList.remove('on');
-
-    var email = document.getElementById('f-email');
-    var invalid = [];
-    form.querySelectorAll('[required]').forEach(function (el) {
-      var msg = '';
-      if (!el.value.trim()) msg = 'This field is required.';
-      else if (el === email && !email.checkValidity()) msg = 'Please enter a valid email address.';
-      setFieldError(el, msg);
-      if (msg) invalid.push(el);
-    });
-    if (invalid.length) {
-      invalid[0].focus();
-      return fail(invalid.length === 1 ? 'Please correct the highlighted field.' : 'Please correct the ' + invalid.length + ' highlighted fields.');
-    }
-
-    var token = '';
-    try { token = (window.grecaptcha && window.grecaptcha.getResponse) ? window.grecaptcha.getResponse() : ''; } catch (e) {}
-    if (!token && !TEST_MODE) return fail('Please complete the reCAPTCHA check.');
-
-    var interest = document.getElementById('f-interest').value;
-    var source = utm.utm_source ? utm.utm_source.toUpperCase() : 'Website';
-
-    var lines = ['Source: /learn (' + source + ')'];
-    lines.push('Walkthrough interest: ' + TOUR_LABELS[interest]);
-    lines = lines.concat(conditionalLines());
-    var comments = document.getElementById('f-comments').value.trim();
-    if (comments) lines.push('Comments: ' + comments);
-    var utmLine = UTM_KEYS.filter(function (k) { return utm[k]; }).map(function (k) { return k + '=' + utm[k]; }).join(', ');
-    lines.push('UTM: ' + (utmLine || 'none'));
-
-    var body = new URLSearchParams();
-    body.set('_honey', form.querySelector('[name="_honey"]').value);
-    body.set('name', document.getElementById('f-name').value.trim());
-    body.set('email', email.value.trim());
-    body.set('phone', document.getElementById('f-phone').value.trim());
-    body.set('organization', document.getElementById('f-org').value.trim());
-    body.set('title', document.getElementById('f-title').value.trim());
-    body.set('type', typeSel.value);
-    body.set('topic', source + ' · ' + TOUR_LABELS[interest]);
-    body.set('message', lines.join(' | '));
-    body.set('g-recaptcha-response', token);
-
-    btn.disabled = true;
-    btn.textContent = 'Sending…';
-
-    if (TEST_MODE) {
-      console.info('[learn test mode] lead not sent. Payload:', Object.fromEntries(body));
-      try { sessionStorage.setItem(DONE_KEY, interest); } catch (e) {}
-      document.getElementById('test-banner').hidden = false;
-      return showThanks(interest);
-    }
-
-    fetch('/api/contact', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: body.toString(),
-      credentials: 'same-origin'
-    }).then(function (res) {
-      if (res.status === 403) {
-        if (window.grecaptcha) window.grecaptcha.reset();
-        return fail('The reCAPTCHA check failed. Please try again.');
-      }
-      if (!res.ok) throw new Error('HTTP ' + res.status);
-      try { sessionStorage.setItem(DONE_KEY, interest); } catch (e) {}
-      window.dataLayer = window.dataLayer || [];
-      window.dataLayer.push({ event: 'learn_form_submitted', walkthrough_interest: interest, utm_content: utm.utm_content || '' });
-      if (typeof window.clarity === 'function') {
-        window.clarity('set', 'learn_form', 'submitted');
-        if (utm.utm_content) window.clarity('set', 'utm_content', utm.utm_content);
-      }
-      showThanks(interest);
-    }).catch(function () {
-      fail('Something went wrong sending the form. Please try again, or email sales@iremedy.com.');
-    });
+  // Tracking hooks: every tile button carries a stable data-track id.
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('[data-track]') : null;
+    if (!el) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'learn_click', learn_target: el.getAttribute('data-track'), utm_source: utm.utm_source || '', utm_medium: utm.utm_medium || '', utm_content: utm.utm_content || '' });
   });
 })();
 </script>
