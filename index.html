@@ -1226,7 +1226,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <div class="rule"></div>
 
   <!-- SECTION 02 - WHAT WE DO -->
-  <div class="panel panel-3">
+  <div class="panel panel-3" id="what-we-do">
     <div class="grid-lt"></div>
     <div class="p3-grid">
       <div>
@@ -4781,7 +4781,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       history.replaceState({ page: id }, '', canonical);
     } else {
       updateSEO('home');
-      history.replaceState({ page: 'home' }, '', '/');
+      // Keep a section anchor (e.g. /#what-we-do from the Learning Center) and scroll to it.
+      var anchor = /^#[a-z0-9-]+$/i.test(window.location.hash) ? document.getElementById(window.location.hash.slice(1)) : null;
+      history.replaceState({ page: 'home' }, '', anchor ? '/' + window.location.hash : '/');
+      if (anchor) window.addEventListener('load', function() {
+        var hdr = document.getElementById('site-header');
+        window.scrollTo(0, anchor.getBoundingClientRect().top + window.pageYOffset - (hdr ? hdr.offsetHeight : 0));
+      });
     }
   })();
 
