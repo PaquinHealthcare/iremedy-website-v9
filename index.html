@@ -13,6 +13,7 @@ j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
 <!-- End Google Tag Manager -->
   <meta charset="UTF-8" />
   <script>if(location.pathname!=="/"&&location.pathname!=="")document.documentElement.classList.add("deep-link");</script>
+  <script>window.lcBackFrom=/(^|[?&])from=learn(&|$)/.test(location.search)?(location.pathname.replace(/\/+$/,"")||"/"):null;</script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="author" content="iRemedy Healthcare Companies, Inc.">
   <title>Healthcare Distribution &amp; Supply Chain Intelligence | iRemedy Healthcare</title>
@@ -1104,6 +1105,11 @@ j=d.createElement(s),dl=l!="dataLayer"?"&l="+l:"";j.async=true;j.src=
     .peptide-grade-key-grid { grid-template-columns: 1fr !important; }
     .peptide-cred-grid { grid-template-columns: 1fr !important; }
   }
+    /* "Back to Learning Center": shown on home (What We Do) and /pharmacies only when reached with ?from=learn. */
+    #lc-back { position: fixed; left: 24px; top: 0; z-index: 999; display: none; align-items: center; gap: 8px; min-height: 44px; padding: 0 16px; border-radius: 22px; background: #C5A44E; color: #212E3E; font: 600 13px/1 var(--mono); letter-spacing: 1px; text-transform: uppercase; text-decoration: none; white-space: nowrap; box-shadow: 0 4px 14px rgba(0,0,0,.25); transition: background .18s; }
+    #lc-back.on { display: inline-flex; }
+    #lc-back:hover { background: #F2EDE4; color: #212E3E; }
+    @media (max-width: 600px) { #lc-back { left: 12px; min-height: 38px; padding: 0 12px; font-size: 11px; } }
   </style>
 <script src="https://www.google.com/recaptcha/api.js" async defer></script>
 </head>
@@ -1151,6 +1157,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </nav>
   </div>
 </header>
+
+<a id="lc-back" href="/learn#lc-distribution-services" data-track="lc-back-learning-center"><span aria-hidden="true">&larr;</span> Back to Learning Center</a>
 
 <!-- Mobile Nav Overlay -->
 <div class="mobile-nav-overlay" id="mobileNavOverlay">
@@ -4762,6 +4770,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     }
     // Update SEO meta tags
     updateSEO(id);
+    if (window.lcBackUpdate) window.lcBackUpdate();
 
   }
 
@@ -5301,5 +5310,28 @@ window.TS_STATS = {
 })();
 </script>
 <script src="/assets/cookie-consent.js" defer></script>
+<script>
+(function () {
+  // "Back to Learning Center": shown only on the page reached from a /learn link carrying ?from=learn
+  // (home What We Do or /pharmacies). It is dropped as soon as the visitor moves to another page.
+  var btn = document.getElementById('lc-back');
+  if (!btn) return;
+  function update() {
+    var p = location.pathname.replace(/\/+$/, '') || '/';
+    if (window.lcBackFrom && p !== window.lcBackFrom) window.lcBackFrom = null;
+    var on = !!window.lcBackFrom && (p === '/' || p === '/pharmacies');
+    btn.classList.toggle('on', on);
+    if (on) {
+      var hdr = document.getElementById('site-header');
+      btn.style.top = ((hdr ? hdr.offsetHeight : 0) + 12) + 'px';
+    }
+  }
+  window.lcBackUpdate = update;
+  update();
+  window.addEventListener('popstate', update);
+  window.addEventListener('resize', update);
+  window.addEventListener('load', update);
+})();
+</script>
 </body>
 </html>
