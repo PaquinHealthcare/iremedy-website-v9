@@ -77,6 +77,9 @@ button{font:inherit;color:inherit;cursor:pointer}
 #count{font:500 12px/1 var(--mono);color:#a9b6c7;min-width:58px;text-align:right;letter-spacing:.5px}
 
 /* ---------- caption ---------- */
+.demo-note{grid-column:1/-1;border-top:1px solid var(--line);background:var(--paper);padding:8px 22px;font:500 12px/1.4 var(--mono);letter-spacing:.4px;color:#3d4652}
+.t-demo-note{margin-top:14px;font:500 12px/1.4 var(--mono);letter-spacing:.4px;color:#3d4652}
+.tile .tdn{font:400 11px/1.35 var(--mono);color:#8d9bb0;margin:4px 2px 0}
 #cap{position:fixed;z-index:20;left:50%;bottom:18px;transform:translateX(-50%);width:min(1240px,calc(100vw - 36px));
   background:var(--paper2);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.45);display:grid;
   grid-template-columns:minmax(220px,300px) 1fr auto;align-items:stretch;overflow:hidden;transition:opacity .5s,transform .5s var(--ease)}
@@ -276,6 +279,7 @@ a.go:hover{color:#fff}
   <div class="cap-nav"><div class="dots" id="capDots"></div>
     <div class="arrows"><button class="arr" id="prev" aria-label="Previous"><svg viewBox="0 0 16 16"><path d="M10 3 5 8l5 5"/></svg></button><button class="arr" id="next" aria-label="Next"><svg viewBox="0 0 16 16"><path d="m6 3 5 5-5 5"/></svg></button></div></div>
   <div id="apbar"></div>
+  <div class="demo-note" id="capDemoNote">Software demonstration. Synthetic data. iRemedy does not compound or dispense medications.</div>
 </section>
 
 <!-- Title card -->
@@ -293,6 +297,7 @@ a.go:hover{color:#fff}
       <div class="keys"><kbd>&larr;</kbd> <kbd>&rarr;</kbd> or <kbd>Space</kbd> to move &nbsp;&middot;&nbsp; <kbd>Esc</kbd> all stops &nbsp;&middot;&nbsp; <kbd>1</kbd>-<kbd>6</kbd> chapters &nbsp;&middot;&nbsp; <kbd>A</kbd> auto-play &nbsp;&middot;&nbsp; <kbd>F</kbd> full screen &nbsp;&middot;&nbsp; <span class="new">New</span> and gold markers flag new features</div>
     </div>
     <div class="t-art" id="tArt"></div>
+    <p class="t-demo-note">Software demonstration. Synthetic data. iRemedy does not compound or dispense medications.</p>
   </div>
 </section>
 
@@ -319,6 +324,7 @@ a.go:hover{color:#fff}
 <!-- Overview -->
 <section id="ov" aria-label="All stops">
   <div class="ov-head"><h2>All stops</h2><span>Click a stop to jump &middot; Esc to close</span></div>
+  <p class="t-demo-note" style="color:#c8cdd3;margin:0 0 18px">Software demonstration. Synthetic data. iRemedy does not compound or dispense medications.</p>
   <div id="ovBody"></div>
 </section>
 <div class="tip" id="tip"></div>
